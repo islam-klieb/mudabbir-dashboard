@@ -63,7 +63,9 @@ body {
     "notif trans trans"
     "bills trans trans"
     "budget chart pay"
-    "budget acc pay";
+    "budget acc pay"
+    "budget . ."
+    "budget . .";
   margin-right: 256px;
 }
 @media (max-width: 1279px) {
@@ -78,8 +80,8 @@ body {
       "bills bills bills acc acc acc"
       "budget budget budget pay pay pay"
       "budget budget budget pay pay pay"
-      "budget budget budget budget budget budget"
-      "budget budget budget budget budget budget";
+      "budget budget budget . . ."
+      "budget budget budget . . .";
     margin-right: 70px;
   }
 }
@@ -99,6 +101,7 @@ body {
       "acc"
       "pay";
     margin-right: 0;
+    padding: 16px;
   }
 }
 /* ----------------sidebar--------------- */
